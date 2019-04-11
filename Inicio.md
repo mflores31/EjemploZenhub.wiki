@@ -6,6 +6,6 @@
 
 ## Historias de Usuario.
 
-[[HU1-LOGIN]]
+* [[HU1-LOGIN]]
 
 ## Integrantes del Equipo
